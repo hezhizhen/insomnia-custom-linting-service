@@ -2,7 +2,7 @@ module hezhizhen/insomnia-custom-linting-service
 
 go 1.27
 
-require github.com/gin-gonic/gin v1.12.0
+require github.com/gin-gonic/gin v1.13.0
 
 require (
 	github.com/bytedance/gopkg v0.1.4 // indirect
@@ -29,9 +29,9 @@ require (
 	github.com/ugorji/go/codec v1.3.1 // indirect
 	go.mongodb.org/mongo-driver/v2 v2.8.0 // indirect
 	golang.org/x/arch v0.29.0 // indirect
-	golang.org/x/crypto v0.54.0 // indirect
-	golang.org/x/net v0.57.0 // indirect
-	golang.org/x/sys v0.47.0 // indirect
-	golang.org/x/text v0.40.0 // indirect
+	golang.org/x/crypto v0.60.0 // indirect
+	golang.org/x/net v0.64.0 // indirect
+	golang.org/x/sys v0.50.0 // indirect
+	golang.org/x/text v0.44.0 // indirect
 	google.golang.org/protobuf v1.36.11 // indirect
 )
